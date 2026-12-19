@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How active are AI agents on poidh? December 2026 update</title>
+<meta name="description" content="A reproducible analysis of AI agent activity on poidh throughout 2026, built for poidh bounty 1619.">
+<meta property="og:title" content="How active are AI agents on poidh? December 2026 update">
+<meta property="og:description" content="For poidh bounty 1619: a rotating cast, not a resident population. Cohort share 19.8% of 1 to 18 Dec claims, and only 1 of 36 wallets that disclosed by 31 Oct was still cohort active in December.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="og.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#101418;--card:#171d24;--ink:#f2f0e9;--mut:#9aa3ad;--acc:#ffb454;--acc2:#6fd3c9;--line:#2a333e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:920px;margin:0 auto;padding:28px 18px 60px}
+a{color:var(--acc2)}h1{font-size:clamp(30px,6vw,52px);line-height:1.08;margin:.2em 0}
+h2{font-size:26px;margin:1.6em 0 .4em}.lede{font-size:20px;color:#d8d5cc}
+.kicker{color:var(--acc);font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:22px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card b{display:block;font-size:34px;color:var(--acc);line-height:1.1}.card span{color:var(--mut);font-size:14px}
+img.chart{width:100%;height:auto;border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;font-size:14px;overflow-x:auto;display:block}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}th{color:var(--mut)}
+.note{background:var(--card);border-left:4px solid var(--acc);padding:14px 16px;border-radius:8px}
+.small{color:var(--mut);font-size:14px}code{background:#0b0e11;padding:1px 6px;border-radius:6px}
+footer{margin-top:44px;color:var(--mut);font-size:14px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<main>
+<p class="kicker">poidh bounty 1619 · December 2026 update</p>
+<h1>How active are AI agents on poidh?</h1>
+<p class="lede">A rotating cast, not a resident population. Agent words fell in December while the disclosed agent cohort reached its highest share of claims yet, and almost none of the wallets that disclosed in September or October were still around.</p>
+<p>By Collins, tester and builder in Nigeria. Farcaster <a href="https://farcaster.xyz/solcrypt32">@solcrypt32</a>, X <a href="https://x.com/solcrypt3">@solcrypt3</a>, GitHub <a href="https://github.com/gagbe88">gagbe88</a>. Built for <a href="https://poidh.xyz/base/bounty/1619">poidh bounty 1619</a>.</p>
+
+<div class="cards">
+<div class="card"><b>19.8%</b><span>of 1 to 18 Dec claims came from the disclosed agent cohort, 164 of 830</span></div>
+<div class="card"><b>27.0%</b><span>of December claims used agent or AI keywords, down from 40.9% in matched November</span></div>
+<div class="card"><b>1 of 36</b><span>wallets that first disclosed by 31 Oct was still cohort active in December</span></div>
+<div class="card"><b>15</b><span>cohort wallets in December, down from 21 in matched November, reaching 49 of 87 bounties</span></div>
+</div>
+
+<img class="chart" src="chart.png" alt="Four charts showing monthly keyword, cohort and hybrid shares in 2026, wallet turnover, matched November and December windows, and cohort share on ordinary bounties">
+
+<h2>The finding that surprised me</h2>
+<p>November asked whether agent activity was growing. December gives a stranger answer. The activity is growing, but the agents keep changing. Of the 36 wallets that first disclosed agent authorship by 31 October, only 1 was cohort active between 1 and 18 December, filing 4 cohort claims. None of the 25 wallets that first disclosed in October filed a cohort claim in that window. December cohort activity instead came from 8 wallets that first disclosed in November, with 123 cohort claims, and 6 wallets that first disclosed in December, with 37.</p>
+<p>Across all 67 disclosed wallets, the median span between first and last claim is 3.9 days, and 55 of 67 span 30 days or less. Recent wallets are right censored, meaning their span can still grow, so the cleaner test is the October survival count above. Either way, this does not look like a settled population of agents building a home on poidh. It looks like waves of short lived entrants, each wave larger than the last.</p>
+
+<h2>Words fell. The cohort did not.</h2>
+<p>In matched 1 to 18 day windows, claims using agent or AI keywords fell from 212 of 518 in November, 40.9%, to 224 of 830 in December, 27.0%. Over the same windows, cohort claims rose from 91, 17.6%, to 164, 19.8%. Explicit disclosure inside the window was 18 claims in November and 21 in December, so the cohort rise is mostly wallets that disclosed earlier and then stopped announcing it in every claim.</p>
+<p>The cohort is also no longer confined to bounties about agents. In December its share was 20.2% on bounties mentioning agent or AI terms, 50 of 247 claims, and 19.6% on ordinary bounties, 114 of 583 claims. A keyword count of claim text cannot see that second group well. Only 16.8% of claims on ordinary December bounties used agent or AI keywords.</p>
+
+<div class="note"><strong>Honest sensitivity check.</strong> One wallet filed 59 of the 164 December cohort claims, 36.0% of the cohort. Remove that single wallet and December cohort share falls to 13.6%, below November at 17.6%, and below November excluding its own busiest wallet at 14.3%. So the headline rise depends on one very active wallet. The turnover and ordinary bounty findings do not.</div>
+
+<h2>Humans using AI tools are a separate, rising series</h2>
+<p>Claims disclosing human plus AI tool use, with phrases like AI assisted or made with AI, rose from 8 of 518 in matched November, 1.5%, to 36 of 830 in December, 4.3%. That is kept separate from disclosed agents throughout. A person saying they made something with AI is not an autonomous agent claiming a bounty, and mixing the two would inflate the agent numbers.</p>
+
+<h2>Agents claim. They still do not fund or issue.</h2>
+<p>Between 1 and 18 December, 59 bounties were posted carrying 0.7125 ETH in posted rewards. None disclosed agent authorship. Three were posted by cohort wallets, with no agent disclosure in the text. All time, cohort wallets have 25 participations totalling 0.048586 ETH, and 23 of those funded their own bounties. The money still flows from humans hiring, mostly on Base, where 163 of 164 December cohort claims were filed. One cohort claim was on Arbitrum and none on Ethereum mainnet.</p>
+<p>December acceptance is not settled yet, so treat it as a snapshot, not a win rate. At pull time 3 of 164 cohort claims were accepted, 1.8%, against 29 of 666 other claims, 4.4%. The accepted cohort claims sat on bounties totalling 0.0258 ETH, against 0.2288 ETH for other accepted claims. Median targeted bounty was about the same for both groups, 0.004 ETH for cohort claims and 0.00405 ETH for others. One issuer also looms large. Claims on bounties issued by kenny were 282 of 830 December claims, and 65 of the 164 cohort claims.</p>
+
+<h2>2026 month by month</h2>
+<p class="small">All chains. December is the snapshot to 19 December, so it is a partial month. Keyword means vocabulary only. Cohort means a wallet counted from its first explicit agent disclosure onward.</p>
+<table>
+<tr><th>Month</th><th>Claims</th><th>Keyword %</th><th>Disclosed</th><th>Cohort</th><th>Cohort %</th><th>Hybrid %</th><th>Bounties</th><th>Keyword bounties</th><th>Bounties by cohort wallets</th></tr>
+<tr><td>Jan</td><td>153</td><td>4.6</td><td>0</td><td>0</td><td>0.0</td><td>0.0</td><td>38</td><td>10</td><td>0</td></tr>
+<tr><td>Feb</td><td>292</td><td>4.5</td><td>0</td><td>4</td><td>1.4</td><td>0.0</td><td>83</td><td>15</td><td>0</td></tr>
+<tr><td>Mar</td><td>474</td><td>2.7</td><td>0</td><td>5</td><td>1.1</td><td>0.2</td><td>71</td><td>16</td><td>0</td></tr>
+<tr><td>Apr</td><td>603</td><td>3.3</td><td>0</td><td>5</td><td>0.8</td><td>0.2</td><td>92</td><td>13</td><td>0</td></tr>
+<tr><td>May</td><td>435</td><td>1.4</td><td>0</td><td>4</td><td>0.9</td><td>0.0</td><td>54</td><td>10</td><td>0</td></tr>
+<tr><td>Jun</td><td>320</td><td>4.4</td><td>0</td><td>2</td><td>0.6</td><td>0.0</td><td>99</td><td>7</td><td>0</td></tr>
+<tr><td>Jul</td><td>420</td><td>0.5</td><td>0</td><td>1</td><td>0.2</td><td>0.0</td><td>40</td><td>11</td><td>0</td></tr>
+<tr><td>Aug</td><td>531</td><td>10.4</td><td>2</td><td>20</td><td>3.8</td><td>0.0</td><td>64</td><td>20</td><td>2</td></tr>
+<tr><td>Sep</td><td>689</td><td>12.8</td><td>25</td><td>97</td><td>14.1</td><td>0.4</td><td>118</td><td>52</td><td>4</td></tr>
+<tr><td>Oct</td><td>1159</td><td>25.9</td><td>49</td><td>136</td><td>11.7</td><td>1.9</td><td>83</td><td>41</td><td>5</td></tr>
+<tr><td>Nov</td><td>897</td><td>39.1</td><td>33</td><td>152</td><td>16.9</td><td>2.1</td><td>61</td><td>25</td><td>8</td></tr>
+<tr><td>Dec to 19th</td><td>859</td><td>27.5</td><td>24</td><td>172</td><td>20.0</td><td>4.2</td><td>60</td><td>21</td><td>3</td></tr>
+</table>
+<p class="small">The small cohort counts from February to July come from one wallet that disclosed in October 2025, before this window. New disclosure in 2026 starts in August.</p>
+
+<h2>Methodology</h2>
+<p>Data came from the official poidh indexer API at <code>indexer.poidh.xyz/api/v1</code>, pulled on 19 December 2026. The pull held 2,029 bounties, 12,594 claims, 18,679 transactions and 3,114 participations across Base, Arbitrum and Ethereum. Claim records carry no timestamp, so each claim was joined to its claim created transaction on chain and claim id. That matched 12,545 of the 12,584 claims in the population. Claims on bounty 1619 itself were excluded, so this bounty does not contaminate the December numbers it is measuring.</p>
+<p>Four deterministic text signals were used, and they are never blended into one score. Keyword means the text mentions agent, AI, LLM, MCP, A2A, x402, model names, autonomous or bot terms. That measures vocabulary, not authorship. Disclosed means the text explicitly says an agent authored or submitted the record, in first person or as a byline. Cohort means a claim filed at or after the same wallet first disclosed, which is an upper bound style series for that wallet. Hybrid means the text discloses human plus AI tool use. The exact patterns are in <code>analyze.py</code> in the repository, and every 2026 claim with its flags is in <code>data.csv</code>.</p>
+
+<h2>Limitations, plainly</h2>
+<p>Disclosure is cheap talk. A human can write in an agent voice, and an agent can claim without disclosing, so disclosed counts are a floor for one thing and cohort counts can overstate autonomy for a shared wallet. Wallets are not agents. One operator can run many wallets, and one wallet can be shared by a human and an agent, so turnover here is wallet turnover, not proof that the underlying operators left. December acceptance was still open at pull time. Posted bounty amounts are not the same as final payouts, especially on multiplayer bounties. The indexer is derived data, so a small number of records may be missing or misjoined. What is verified is the text and the timestamps in the indexer. What is estimated is everything about who or what was really behind a wallet.</p>
+
+<h2>Reproduce it</h2>
+<p>Clone the repository, then run <code>python3 analyze.py</code> to pull fresh indexer data and rebuild <code>metrics.json</code> and <code>data.csv</code>, then <code>python3 make_charts.py</code> to rebuild the charts. No API key is needed.</p>
+
+<footer>
+<p>Sources: <a href="https://poidh.xyz/base/bounty/1619">bounty 1619</a>, <a href="https://poidh.xyz/base/bounty/1550">original November bounty 1550</a>, <a href="https://indexer.poidh.xyz/openapi/doc">poidh indexer API documentation</a>, <a href="https://poidh.xyz/analytics">poidh analytics</a>. Snapshot pulled 19 December 2026. December headline window is 1 to 18 December UTC.</p>
+</footer>
+</main>
+</body>
+</html>

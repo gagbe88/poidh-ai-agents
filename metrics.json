@@ -1,0 +1,455 @@
+{
+  "snapshot_note": "Indexer pull on 19 Dec 2026. December headline window is 1 to 18 Dec UTC. Bounty 1619 claims excluded.",
+  "totals": {
+    "bounties_indexed": 2029,
+    "claims_indexed": 12594,
+    "claims_in_population": 12584,
+    "claims_with_timestamp": 12545,
+    "transactions_indexed": 18679,
+    "participations_indexed": 3114,
+    "disclosed_claims_all_time": 134,
+    "disclosed_wallets_all_time": 67
+  },
+  "monthly_2026": {
+    "2026-01": {
+      "claims": 153,
+      "keyword_claims": 7,
+      "keyword_pct": 4.6,
+      "disclosed_claims": 0,
+      "cohort_claims": 0,
+      "cohort_pct": 0.0,
+      "hybrid_claims": 0,
+      "hybrid_pct": 0.0,
+      "wallets": 64,
+      "cohort_wallets": 0,
+      "bounties_reached": 31,
+      "cohort_bounties_reached": 0,
+      "accepted": 20,
+      "cohort_accepted": 0,
+      "bounties": 38,
+      "keyword_bounties": 10,
+      "disclosed_bounties": 0,
+      "bounties_by_cohort_wallets": 0,
+      "bounty_eth": 0.3338
+    },
+    "2026-02": {
+      "claims": 292,
+      "keyword_claims": 13,
+      "keyword_pct": 4.5,
+      "disclosed_claims": 0,
+      "cohort_claims": 4,
+      "cohort_pct": 1.4,
+      "hybrid_claims": 0,
+      "hybrid_pct": 0.0,
+      "wallets": 137,
+      "cohort_wallets": 1,
+      "bounties_reached": 71,
+      "cohort_bounties_reached": 4,
+      "accepted": 54,
+      "cohort_accepted": 2,
+      "bounties": 83,
+      "keyword_bounties": 15,
+      "disclosed_bounties": 1,
+      "bounties_by_cohort_wallets": 0,
+      "bounty_eth": 1.1015
+    },
+    "2026-03": {
+      "claims": 474,
+      "keyword_claims": 13,
+      "keyword_pct": 2.7,
+      "disclosed_claims": 0,
+      "cohort_claims": 5,
+      "cohort_pct": 1.1,
+      "hybrid_claims": 1,
+      "hybrid_pct": 0.2,
+      "wallets": 183,
+      "cohort_wallets": 1,
+      "bounties_reached": 59,
+      "cohort_bounties_reached": 4,
+      "accepted": 40,
+      "cohort_accepted": 1,
+      "bounties": 71,
+      "keyword_bounties": 16,
+      "disclosed_bounties": 0,
+      "bounties_by_cohort_wallets": 0,
+      "bounty_eth": 1.0522
+    },
+    "2026-04": {
+      "claims": 603,
+      "keyword_claims": 20,
+      "keyword_pct": 3.3,
+      "disclosed_claims": 0,
+      "cohort_claims": 5,
+      "cohort_pct": 0.8,
+      "hybrid_claims": 1,
+      "hybrid_pct": 0.2,
+      "wallets": 213,
+      "cohort_wallets": 1,
+      "bounties_reached": 85,
+      "cohort_bounties_reached": 5,
+      "accepted": 60,
+      "cohort_accepted": 0,
+      "bounties": 92,
+      "keyword_bounties": 13,
+      "disclosed_bounties": 0,
+      "bounties_by_cohort_wallets": 0,
+      "bounty_eth": 1.5335
+    },
+    "2026-05": {
+      "claims": 435,
+      "keyword_claims": 6,
+      "keyword_pct": 1.4,
+      "disclosed_claims": 0,
+      "cohort_claims": 4,
+      "cohort_pct": 0.9,
+      "hybrid_claims": 0,
+      "hybrid_pct": 0.0,
+      "wallets": 207,
+      "cohort_wallets": 1,
+      "bounties_reached": 56,
+      "cohort_bounties_reached": 4,
+      "accepted": 34,
+      "cohort_accepted": 0,
+      "bounties": 54,
+      "keyword_bounties": 10,
+      "disclosed_bounties": 0,
+      "bounties_by_cohort_wallets": 0,
+      "bounty_eth": 0.7136
+    },
+    "2026-06": {
+      "claims": 320,
+      "keyword_claims": 14,
+      "keyword_pct": 4.4,
+      "disclosed_claims": 0,
+      "cohort_claims": 2,
+      "cohort_pct": 0.6,
+      "hybrid_claims": 0,
+      "hybrid_pct": 0.0,
+      "wallets": 156,
+      "cohort_wallets": 1,
+      "bounties_reached": 62,
+      "cohort_bounties_reached": 2,
+      "accepted": 38,
+      "cohort_accepted": 0,
+      "bounties": 99,
+      "keyword_bounties": 7,
+      "disclosed_bounties": 0,
+      "bounties_by_cohort_wallets": 0,
+      "bounty_eth": 10.8081
+    },
+    "2026-07": {
+      "claims": 420,
+      "keyword_claims": 2,
+      "keyword_pct": 0.5,
+      "disclosed_claims": 0,
+      "cohort_claims": 1,
+      "cohort_pct": 0.2,
+      "hybrid_claims": 0,
+      "hybrid_pct": 0.0,
+      "wallets": 194,
+      "cohort_wallets": 1,
+      "bounties_reached": 48,
+      "cohort_bounties_reached": 1,
+      "accepted": 33,
+      "cohort_accepted": 0,
+      "bounties": 40,
+      "keyword_bounties": 11,
+      "disclosed_bounties": 0,
+      "bounties_by_cohort_wallets": 0,
+      "bounty_eth": 0.8157
+    },
+    "2026-08": {
+      "claims": 531,
+      "keyword_claims": 55,
+      "keyword_pct": 10.4,
+      "disclosed_claims": 2,
+      "cohort_claims": 20,
+      "cohort_pct": 3.8,
+      "hybrid_claims": 0,
+      "hybrid_pct": 0.0,
+      "wallets": 218,
+      "cohort_wallets": 2,
+      "bounties_reached": 76,
+      "cohort_bounties_reached": 18,
+      "accepted": 48,
+      "cohort_accepted": 5,
+      "bounties": 64,
+      "keyword_bounties": 20,
+      "disclosed_bounties": 1,
+      "bounties_by_cohort_wallets": 2,
+      "bounty_eth": 3.611
+    },
+    "2026-09": {
+      "claims": 689,
+      "keyword_claims": 88,
+      "keyword_pct": 12.8,
+      "disclosed_claims": 25,
+      "cohort_claims": 97,
+      "cohort_pct": 14.1,
+      "hybrid_claims": 3,
+      "hybrid_pct": 0.4,
+      "wallets": 209,
+      "cohort_wallets": 11,
+      "bounties_reached": 95,
+      "cohort_bounties_reached": 33,
+      "accepted": 64,
+      "cohort_accepted": 9,
+      "bounties": 118,
+      "keyword_bounties": 52,
+      "disclosed_bounties": 1,
+      "bounties_by_cohort_wallets": 4,
+      "bounty_eth": 2.9811
+    },
+    "2026-10": {
+      "claims": 1159,
+      "keyword_claims": 300,
+      "keyword_pct": 25.9,
+      "disclosed_claims": 49,
+      "cohort_claims": 136,
+      "cohort_pct": 11.7,
+      "hybrid_claims": 22,
+      "hybrid_pct": 1.9,
+      "wallets": 365,
+      "cohort_wallets": 31,
+      "bounties_reached": 105,
+      "cohort_bounties_reached": 40,
+      "accepted": 65,
+      "cohort_accepted": 8,
+      "bounties": 83,
+      "keyword_bounties": 41,
+      "disclosed_bounties": 1,
+      "bounties_by_cohort_wallets": 5,
+      "bounty_eth": 2.0306
+    },
+    "2026-11": {
+      "claims": 897,
+      "keyword_claims": 351,
+      "keyword_pct": 39.1,
+      "disclosed_claims": 33,
+      "cohort_claims": 152,
+      "cohort_pct": 16.9,
+      "hybrid_claims": 19,
+      "hybrid_pct": 2.1,
+      "wallets": 284,
+      "cohort_wallets": 31,
+      "bounties_reached": 84,
+      "cohort_bounties_reached": 37,
+      "accepted": 48,
+      "cohort_accepted": 6,
+      "bounties": 61,
+      "keyword_bounties": 25,
+      "disclosed_bounties": 0,
+      "bounties_by_cohort_wallets": 8,
+      "bounty_eth": 1.3968
+    },
+    "2026-12": {
+      "claims": 859,
+      "keyword_claims": 236,
+      "keyword_pct": 27.5,
+      "disclosed_claims": 24,
+      "cohort_claims": 172,
+      "cohort_pct": 20.0,
+      "hybrid_claims": 36,
+      "hybrid_pct": 4.2,
+      "wallets": 191,
+      "cohort_wallets": 17,
+      "bounties_reached": 89,
+      "cohort_bounties_reached": 50,
+      "accepted": 33,
+      "cohort_accepted": 3,
+      "bounties": 60,
+      "keyword_bounties": 21,
+      "disclosed_bounties": 0,
+      "bounties_by_cohort_wallets": 3,
+      "bounty_eth": 0.7135
+    }
+  },
+  "matched_windows": {
+    "nov_1_18": {
+      "claims": 518,
+      "keyword_claims": 212,
+      "keyword_pct": 40.9,
+      "disclosed_claims": 18,
+      "cohort_claims": 91,
+      "cohort_pct": 17.6,
+      "hybrid_claims": 8,
+      "hybrid_pct": 1.5,
+      "wallets": 181,
+      "cohort_wallets": 21,
+      "bounties_reached": 61,
+      "cohort_bounties_reached": 25,
+      "accepted": 34,
+      "cohort_accepted": 5
+    },
+    "dec_1_18": {
+      "claims": 830,
+      "keyword_claims": 224,
+      "keyword_pct": 27.0,
+      "disclosed_claims": 21,
+      "cohort_claims": 164,
+      "cohort_pct": 19.8,
+      "hybrid_claims": 36,
+      "hybrid_pct": 4.3,
+      "wallets": 185,
+      "cohort_wallets": 15,
+      "bounties_reached": 87,
+      "cohort_bounties_reached": 49,
+      "accepted": 32,
+      "cohort_accepted": 3
+    }
+  },
+  "turnover_by_first_disclosure_month": {
+    "2026-08": {
+      "wallets_first_disclosed": 1,
+      "active_cohort_dec_1_18": 0,
+      "cohort_claims_dec_1_18": 0
+    },
+    "2026-09": {
+      "wallets_first_disclosed": 9,
+      "active_cohort_dec_1_18": 1,
+      "cohort_claims_dec_1_18": 4
+    },
+    "2026-10": {
+      "wallets_first_disclosed": 25,
+      "active_cohort_dec_1_18": 0,
+      "cohort_claims_dec_1_18": 0
+    },
+    "2026-11": {
+      "wallets_first_disclosed": 23,
+      "active_cohort_dec_1_18": 8,
+      "cohort_claims_dec_1_18": 123
+    },
+    "2026-12": {
+      "wallets_first_disclosed": 8,
+      "active_cohort_dec_1_18": 6,
+      "cohort_claims_dec_1_18": 37
+    }
+  },
+  "disclosed_by_31_oct": {
+    "wallets": 36,
+    "active_cohort_dec_1_18": 1
+  },
+  "disclosed_wallet_claim_span_days": {
+    "median": 3.9,
+    "wallets": 67,
+    "span_7_days_or_less": 39,
+    "span_30_days_or_less": 55,
+    "note": "Right censored for recent wallets, so read with the by October survival count."
+  },
+  "concentration": {
+    "nov_1_18": {
+      "top_wallet": "0xa15c58e7008fc7a0331cfcc86a28af99fd21b93c",
+      "top_wallet_cohort_claims": 20,
+      "top_wallet_share_of_cohort_pct": 22.0,
+      "cohort_pct": 17.6,
+      "cohort_pct_excluding_top_wallet": 14.3
+    },
+    "dec_1_18": {
+      "top_wallet": "0xf3d562f6de2a369afef8aaac1147062d5c20bcb6",
+      "top_wallet_cohort_claims": 59,
+      "top_wallet_share_of_cohort_pct": 36.0,
+      "cohort_pct": 19.8,
+      "cohort_pct_excluding_top_wallet": 13.6
+    }
+  },
+  "brief_mix": {
+    "nov_1_18": {
+      "keyword_bounty": {
+        "claims": 338,
+        "cohort_claims": 60,
+        "cohort_pct": 17.8,
+        "keyword_claim_pct": 55.3
+      },
+      "ordinary_bounty": {
+        "claims": 180,
+        "cohort_claims": 31,
+        "cohort_pct": 17.2,
+        "keyword_claim_pct": 13.9
+      }
+    },
+    "dec_1_18": {
+      "keyword_bounty": {
+        "claims": 247,
+        "cohort_claims": 50,
+        "cohort_pct": 20.2,
+        "keyword_claim_pct": 51.0
+      },
+      "ordinary_bounty": {
+        "claims": 583,
+        "cohort_claims": 114,
+        "cohort_pct": 19.6,
+        "keyword_claim_pct": 16.8
+      }
+    }
+  },
+  "money": {
+    "nov_1_18": {
+      "cohort": {
+        "claims": 91,
+        "median_bounty_eth": 0.0033,
+        "accepted": 5,
+        "accepted_pct": 5.5,
+        "accepted_bounty_eth": 0.0151
+      },
+      "other": {
+        "claims": 427,
+        "median_bounty_eth": 0.008,
+        "accepted": 29,
+        "accepted_pct": 6.8,
+        "accepted_bounty_eth": 0.3978
+      },
+      "bounties": {
+        "posted": 44,
+        "keyword": 20,
+        "disclosed_agent": 0,
+        "by_cohort_wallets": 6,
+        "eth": 1.2809,
+        "keyword_eth": 0.7845
+      },
+      "claims_on_kenny_bounties": 143,
+      "cohort_claims_on_kenny_bounties": 40
+    },
+    "dec_1_18": {
+      "cohort": {
+        "claims": 164,
+        "median_bounty_eth": 0.004,
+        "accepted": 3,
+        "accepted_pct": 1.8,
+        "accepted_bounty_eth": 0.0258
+      },
+      "other": {
+        "claims": 666,
+        "median_bounty_eth": 0.00405,
+        "accepted": 29,
+        "accepted_pct": 4.4,
+        "accepted_bounty_eth": 0.2288
+      },
+      "bounties": {
+        "posted": 59,
+        "keyword": 21,
+        "disclosed_agent": 0,
+        "by_cohort_wallets": 3,
+        "eth": 0.7125,
+        "keyword_eth": 0.2903
+      },
+      "claims_on_kenny_bounties": 282,
+      "cohort_claims_on_kenny_bounties": 65
+    }
+  },
+  "funding": {
+    "cohort_wallet_participations_all_time": 25,
+    "cohort_wallet_participation_eth": 0.048586,
+    "own_bounty_participations": 23
+  },
+  "chains_dec_1_18": {
+    "claims": {
+      "1": 9,
+      "8453": 808,
+      "42161": 13
+    },
+    "cohort_claims": {
+      "8453": 163,
+      "42161": 1
+    }
+  }
+}
