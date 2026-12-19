@@ -1,0 +1,247 @@
+{
+  "canonical_sha256_excluding_timings": "75144ace0d0de1ddb2de59f13f744aa8cb716620c3b5ad0072eff46c91d269fb",
+  "causal": {
+    "engine_result": {
+      "adjust": [
+        "quality"
+      ],
+      "estimate": 1.9554598869152262,
+      "ipw": 1.9554598869152262,
+      "method": "backdoor",
+      "scope": "sample distribution under declared DAG and assumptions only",
+      "status": "IDENTIFIED_UNDER_ASSUMPTIONS"
+    },
+    "naive_deep_minus_shallow": 4.979,
+    "rows": 6000,
+    "true_effect_by_construction": 2.0
+  },
+  "connectivity": {
+    "bridge_source_11_removed": {
+      "component_sizes": [
+        12,
+        11
+      ],
+      "largest_component_fraction_original": 0.5,
+      "scope": "undirected static connectivity, not service availability"
+    },
+    "intact": {
+      "component_sizes": [
+        24
+      ],
+      "largest_component_fraction_original": 1.0,
+      "scope": "undirected static connectivity, not service availability"
+    },
+    "ordinary_source_3_removed": {
+      "component_sizes": [
+        23
+      ],
+      "largest_component_fraction_original": 0.9583333333333334,
+      "scope": "undirected static connectivity, not service availability"
+    }
+  },
+  "engine_source": "repo/engines/six-engine-preview (cloned 19 Dec 2026, HEAD 2234e9e7b1298a3acef31fd3f999ff5118d18650)",
+  "push_sum": {
+    "bridge_cut_300_steps": {
+      "estimates": [
+        2.981749999999995,
+        2.9817499999999963,
+        2.9817499999999977,
+        2.9817499999999995,
+        2.98175,
+        2.98175,
+        2.98175,
+        2.9817499999999995,
+        2.9817499999999995,
+        2.9817499999999977,
+        2.981749999999997,
+        2.981749999999997,
+        8.46425,
+        8.46425,
+        8.46425,
+        8.46425,
+        8.46425,
+        8.46425,
+        8.46425,
+        8.46425,
+        8.464250000000002,
+        8.46425,
+        8.464250000000002,
+        8.46425
+      ],
+      "initial_mean": 5.723,
+      "mass_error": 0.0,
+      "max_error": 2.741250000000005,
+      "weight_error": 7.105427357601002e-15
+    },
+    "bridge_cut_node0_error_pct": -47.9,
+    "bridge_cut_node0_estimate": 2.9817,
+    "bridge_cut_spread": 5.4825,
+    "directed_path_50_steps": {
+      "estimates": [
+        0.0,
+        0.0196078431372549,
+        0.04075235109717868,
+        0.06361371910327648,
+        0.0884001656209192,
+        0.11535332599698894,
+        0.14475487053134403,
+        3.5000000077963804
+      ],
+      "initial_mean": 3.5,
+      "mass_error": 0.0,
+      "max_error": 3.5,
+      "weight_error": 0.0
+    },
+    "intact_300_steps": {
+      "estimates": [
+        5.716240112565181,
+        5.714854729400684,
+        5.71393265570085,
+        5.712960516455451,
+        5.712694882129866,
+        5.713015344196042,
+        5.712753374166872,
+        5.713074174321135,
+        5.713289206127674,
+        5.714514519523659,
+        5.715290819347495,
+        5.718010051327254,
+        5.726469160573381,
+        5.73057109130256,
+        5.731609650697677,
+        5.731600641646713,
+        5.731670655161062,
+        5.731750135269685,
+        5.7319450004547035,
+        5.731735705193247,
+        5.732004169660917,
+        5.731984159616906,
+        5.73151669913639,
+        5.73056474308263
+      ],
+      "initial_mean": 5.723,
+      "mass_error": 2.842170943040401e-14,
+      "max_error": 0.010305117870133884,
+      "weight_error": 7.105427357601002e-15
+    },
+    "true_mean_value_per_hour": 5.723
+  },
+  "queue_sweep_mu_6_per_day": [
+    {
+      "arrival_per_day": 2,
+      "mean_system_time": 0.25,
+      "mean_wait_queue": 0.08333333333333333,
+      "model": "stationary M/M/1",
+      "stable": true,
+      "utilization": 0.3333333333333333
+    },
+    {
+      "arrival_per_day": 3,
+      "mean_system_time": 0.3333333333333333,
+      "mean_wait_queue": 0.16666666666666666,
+      "model": "stationary M/M/1",
+      "stable": true,
+      "utilization": 0.5
+    },
+    {
+      "arrival_per_day": 4,
+      "mean_system_time": 0.5,
+      "mean_wait_queue": 0.3333333333333333,
+      "model": "stationary M/M/1",
+      "stable": true,
+      "utilization": 0.6666666666666666
+    },
+    {
+      "arrival_per_day": 5,
+      "mean_system_time": 1.0,
+      "mean_wait_queue": 0.8333333333333334,
+      "model": "stationary M/M/1",
+      "stable": true,
+      "utilization": 0.8333333333333334
+    },
+    {
+      "arrival_per_day": 5.5,
+      "mean_system_time": 2.0,
+      "mean_wait_queue": 1.8333333333333333,
+      "model": "stationary M/M/1",
+      "stable": true,
+      "utilization": 0.9166666666666666
+    },
+    {
+      "arrival_per_day": 5.9,
+      "mean_system_time": 10.000000000000036,
+      "mean_wait_queue": 9.83333333333337,
+      "model": "stationary M/M/1",
+      "stable": true,
+      "utilization": 0.9833333333333334
+    },
+    {
+      "arrival_per_day": 6.5,
+      "mean_system_time": null,
+      "mean_wait_queue": null,
+      "model": "stationary M/M/1",
+      "stable": false,
+      "utilization": 1.0833333333333333
+    }
+  ],
+  "ramsey": {
+    "nodes_5": {
+      "colourings_examined": 111,
+      "formal_kernel_verified": false,
+      "red_edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "status": "COUNTEREXAMPLE"
+    },
+    "nodes_6": {
+      "colourings_examined": 16384,
+      "formal_kernel_verified": false,
+      "red_edges": [],
+      "status": "EXHAUSTED"
+    }
+  },
+  "regret_matching": {
+    "column_policy": [
+      3.333333333333333e-05,
+      3.333333333333333e-05,
+      0.9999333333333332
+    ],
+    "duality_gap": 0.0005223550724640091,
+    "iterations": 10000,
+    "lower_value": 6.999610978260869,
+    "row_policy": [
+      9.270833333333334e-05,
+      0.9998709148550724,
+      3.637681159420293e-05
+    ],
+    "upper_value": 7.000133333333333
+  },
+  "seed": 20261219,
+  "timings_seconds": {
+    "causal_6000_rows": 0.2074,
+    "connectivity_intact": 0.0001,
+    "push_sum_intact": 0.0139,
+    "ramsey_5": 0.0001,
+    "ramsey_6": 0.0111,
+    "regret_10000_steps": 0.1359
+  }
+}
