@@ -70,7 +70,7 @@ for ax in axes.flat:
     for s in ax.spines.values():
         s.set_alpha(.4)
 fig.text(.01, .01, "Source: official poidh indexer API, pull 19 Dec 2026. Claims on bounty 1619 excluded. "
-                   "December monthly point is the snapshot to 19 Dec. Cohort means a wallet that disclosed agent authorship at least once, counted from that disclosure onward.",
+                   "December point is snapshot to 19 Dec. Cohort: wallets that disclosed agent authorship, counted from disclosure.",
          fontsize=9, color=MUT)
 fig.tight_layout(rect=[0, .03, 1, .93])
 fig.savefig(os.path.join(HERE, "chart.png"), dpi=150, facecolor=BG)
