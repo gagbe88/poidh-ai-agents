@@ -1,0 +1,13 @@
+PkgGate verdict: BLOCK  (4 package(s), npm)
+[PASS] npm:ethers@5.7.2 (latest 6.18.0)
+  - exists, no known vulnerabilities in 5.7.2, no install script, not a lookalike
+[BLOCK] npm:lodash@4.17.20 (latest 4.18.1)
+  - 4 known vulnerabilities in 4.17.20 (GHSA-29mw-wpgm-hmr9, GHSA-35jh-r3h4-6jhm, GHSA-r5fr-rjxr-66jc, GHSA-xxjr-mmjv-4gpg), upgrade before installing
+  fix: use lodash@4.18.1 or newer, then recheck
+[WARN] npm:crypto (latest 1.0.1)
+  - shadows the Node built-in "crypto", a classic supply chain trick, you almost certainly do not need this package
+  - deprecated: This package is no longer supported. It's now a built-in Node module. If you've depended on crypto, you should switch to the one that's built-in.
+[BLOCK] npm:totally-invented-pkggate-xyz-123
+  - does not exist on npm, hallucinated or removed package, installing it hands the name to whoever registers it first
+Summary: 2 block, 1 warn, 1 pass, 0 skip, 0 unverified.
+Do not run that install as written.

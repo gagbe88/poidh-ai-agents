@@ -1,0 +1,1 @@
+{"bin":{"pkggate":"pkggate.mjs"},"description":"Pre-install package firewall for agents: paste an install command, get BLOCK, WARN or PASS per package before anything runs.","engines":{"node":">=24"},"license":"MIT","name":"pkggate","scripts":{"start":"node pkggate.mjs","test":"node --test test/pkggate.test.mjs"},"type":"module","version":"1.0.0"}
