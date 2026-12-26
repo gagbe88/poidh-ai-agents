@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="522" viewBox="0 0 1200 522">
+<rect width="1200" height="100%" fill="#0b1020"/>
+<text x="40" y="48" font-family="monospace" font-size="30" fill="#7ee787">PkgGate shop terminal</text>
+<text x="40" y="92" font-family="monospace" font-size="19" fill="#f85149">PkgGate verdict: BLOCK  (4 package(s), npm)</text>
+<text x="40" y="118" font-family="monospace" font-size="19" fill="#7ee787">[PASS] npm:ethers@5.7.2 (latest 6.18.0)</text>
+<text x="40" y="144" font-family="monospace" font-size="19" fill="#e6edf3">  - exists, no known vulnerabilities in 5.7.2, no install script, not a lookalike</text>
+<text x="40" y="170" font-family="monospace" font-size="19" fill="#f85149">[BLOCK] npm:lodash@4.17.20 (latest 4.18.1)</text>
+<text x="40" y="196" font-family="monospace" font-size="19" fill="#e6edf3">  - 4 known vulnerabilities in 4.17.20 (GHSA-29mw-wpgm-hmr9, GHSA-35jh-r3h4-6jhm,</text>
+<text x="40" y="222" font-family="monospace" font-size="19" fill="#e6edf3">  GHSA-r5fr-rjxr-66jc, GHSA-xxjr-mmjv-4gpg), upgrade before installing</text>
+<text x="40" y="248" font-family="monospace" font-size="19" fill="#e6edf3">  fix: use lodash@4.18.1 or newer, then recheck</text>
+<text x="40" y="274" font-family="monospace" font-size="19" fill="#d29922">[WARN] npm:crypto (latest 1.0.1)</text>
+<text x="40" y="300" font-family="monospace" font-size="19" fill="#e6edf3">  - shadows the Node built-in &quot;crypto&quot;, a classic supply chain trick, you almost certainly</text>
+<text x="40" y="326" font-family="monospace" font-size="19" fill="#e6edf3">  do not need this package</text>
+<text x="40" y="352" font-family="monospace" font-size="19" fill="#e6edf3">  - deprecated: This package is no longer supported. It&#x27;s now a built-in Node module. If</text>
+<text x="40" y="378" font-family="monospace" font-size="19" fill="#e6edf3">  you&#x27;ve depended on crypto, you should switch to the one that&#x27;s built-in.</text>
+<text x="40" y="404" font-family="monospace" font-size="19" fill="#f85149">[BLOCK] npm:totally-invented-pkggate-xyz-123</text>
+<text x="40" y="430" font-family="monospace" font-size="19" fill="#e6edf3">  - does not exist on npm, hallucinated or removed package, installing it hands the name to</text>
+<text x="40" y="456" font-family="monospace" font-size="19" fill="#e6edf3">  whoever registers it first</text>
+<text x="40" y="482" font-family="monospace" font-size="19" fill="#e6edf3">Summary: 2 block, 1 warn, 1 pass, 0 skip, 0 unverified.</text>
+<text x="40" y="508" font-family="monospace" font-size="19" fill="#e6edf3">Do not run that install as written.</text>
+</svg>
